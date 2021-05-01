@@ -1,5 +1,3 @@
-# Règles de mon système
-
 Mon système est actuellement très simple, en particulier, il ne comporte que trois type d’individus, des proies, des prédateurs et de l’herbe.
 
 ## Caractéristiques de chacun des types d’individus
