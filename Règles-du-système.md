@@ -1,4 +1,4 @@
-Mon système est actuellement très simple, en particulier, il ne comporte que trois type d’individus, des proies, des prédateurs et de l’herbe.
+Le système ne comporte que trois entités, l’herbe, les proies et les prédateurs.
 
 ## Caractéristiques de chacun des types d’individus
 
