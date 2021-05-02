@@ -4,7 +4,7 @@
 ### Lancement
 
 Lors du lancement de l’application, un certain nombre de question vous seront posées afin de configurer l’affichage.
-Dans un premier temps, la taille de la fenêtre va vous être demandée (en pixels). *Pour que l’utilisation soit la plus agréable possible, je vous conseille de mettre la plus grande taille que vous pouvez* (la taille de votre écran, moins quelques pixels, car la barre de titre prend quelques pixels).
+Dans un premier temps, la taille de la fenêtre va vous être demandée (en pixels). *Pour que l’utilisation soit la plus agréable possible, je vous conseille de mettre la plus grande taille que vous pouvez* (la taille de votre écran, moins quelques pixels, car la barre de titre prend de la place).
 Puis, il vous sera demandé la taille de la grille en `x` et en `y`. Ici, il faut renseigner le nombre de case souhaité. Ces nombres sont limités à vingt (ce qui fait quand même maximum 400 cases).
 Enfin, il vous sera demandé le nombre de proies et le nombre de prédateur que vous souhaitez pour l’initialisation, il faut donc que le nombre d’individus (nombres proies + nombres prédateurs) soit inférieur aux nombres de cases dans la grille. Ce nombre va, bien évidement, évoluer et pourra être modifier manuellement par la suite.
 
