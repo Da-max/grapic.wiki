@@ -25,7 +25,7 @@ Le système ne comporte que trois entités, l’herbe, les proies et les prédat
     * De vieillesse
 * Peut se reproduire.
 
-## Règles de mon jeu
+## Règles du système
 
 À chaque tour, des actions sont faites dans cet ordre, voici un résumé des règles qui s’appliquent à chacun des types.
 
