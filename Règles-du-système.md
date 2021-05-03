@@ -27,13 +27,13 @@ Le système ne comporte que trois entités, l’herbe, les proies et les prédat
 
 ## Règles du système
 
-À chaque tour, des actions sont faites dans cet ordre, voici un résumé des règles qui s’appliquent à chacun des types.
+À chaque génération, des actions sont faites dans cet ordre, voici un résumé des règles qui s’appliquent à chacun des types.
 
 ### Les proies
 
 * On regarde s’il y a une proie du genre différent à côté d’elle, que les deux ne se sont pas encore reproduit ce tour-ci, et qu’il y a une case vide autour de la proie :
     * → si oui, elles se reproduisent en fonction d’une probabilité (définis par les variables de configuration), une nouvelle proie est créée, sur la case vide trouvé avant, et elles ne pourront plus se reproduire pour ce tour.
-    * → si non, mais qu’une case vide a été trouvé, elle se déplace sur cette case, son compteur de jeûne revient à 0, car elle mange l’herbe sur cette case
+    * → si non, mais qu’une case vide a été trouvé, elle se déplace sur cette case, son compteur de jeûne revient à 0, car elle mange l’herbe sur cette case.
     * → si aucune case n’a été trouvé, rien ne se passe.
 * On vérifie si la proie n’est pas trop vieille ou trop affamé :
     * → si c’est le cas, en fonction d’une probabilité, elle meure (ou reste en vie). *(TODO : augmenter son compteur de vie et faire en sorte que plus elle est vieille, plus elle à de chance de mourir)*.
